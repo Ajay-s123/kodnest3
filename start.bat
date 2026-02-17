@@ -1,0 +1,3 @@
+@echo off
+echo Starting AI Resume Builder - KodNest Premium Build System...
+npm run dev

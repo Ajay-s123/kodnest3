@@ -1,0 +1,273 @@
+.preview-page {
+  min-height: 100vh;
+  background: #F7F6F3;
+}
+
+.preview-actions {
+  padding: 24px 40px;
+  background: #fff;
+  border-bottom: 1px solid #d4d2cc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.export-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.export-btn {
+  padding: 12px 32px;
+  background: #8B0000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.export-btn.secondary {
+  background: #e8e7e3;
+  color: #2a2a2a;
+}
+
+.export-warning {
+  padding: 16px 24px;
+  background: #fff3cd;
+  border: 1px solid #d4d2cc;
+  border-radius: 4px;
+  color: #856404;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 16px 24px;
+  background: #0066ff;
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-size: 0.9rem;
+  font-weight: 500;
+  animation: slideIn 0.3s ease;
+  z-index: 1000;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.ats-score-display {
+  margin: 40px auto;
+  max-width: 600px;
+  padding: 32px;
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #d4d2cc;
+  text-align: center;
+}
+
+.score-circle-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.score-circle {
+  position: relative;
+  width: 160px;
+  height: 160px;
+}
+
+.score-circle svg {
+  transform: rotate(-90deg);
+}
+
+.score-circle-bg {
+  fill: none;
+  stroke: #e8e7e3;
+  stroke-width: 12;
+}
+
+.score-circle-progress {
+  fill: none;
+  stroke-width: 12;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.score-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-family: Georgia, serif;
+}
+
+.score-status {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.score-suggestions {
+  text-align: left;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #d4d2cc;
+}
+
+.score-suggestions-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #2a2a2a;
+}
+
+.score-suggestion-item {
+  padding: 8px 0;
+  color: #6a6a6a;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.score-suggestion-item:before {
+  content: '•';
+  color: #8B0000;
+  font-weight: bold;
+}
+
+.resume-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 64px 40px;
+  background: #fff;
+  min-height: calc(100vh - 80px);
+}
+
+@media print {
+  .preview-actions,
+  .top-nav {
+    display: none !important;
+  }
+
+  .preview-page {
+    background: #fff !important;
+  }
+
+  .resume-container {
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+    background: #fff !important;
+    min-height: auto;
+  }
+
+  body {
+    background: #fff !important;
+  }
+
+  .resume-content * {
+    color: #000 !important;
+  }
+
+  .resume-entry,
+  .resume-section {
+    page-break-inside: avoid;
+  }
+
+  @page {
+    margin: 0.75in;
+    size: letter;
+  }
+}
+
+.resume-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.resume-name {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: #2a2a2a;
+}
+
+.resume-contact {
+  color: #6a6a6a;
+  font-size: 0.9rem;
+}
+
+.resume-section {
+  margin-bottom: 40px;
+}
+
+.resume-section h2 {
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+  color: #2a2a2a;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 1rem;
+}
+
+.resume-entry {
+  margin-bottom: 24px;
+}
+
+.resume-entry-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.resume-entry-title {
+  font-weight: 600;
+  color: #2a2a2a;
+}
+
+.resume-entry-meta {
+  color: #6a6a6a;
+  font-size: 0.9rem;
+}
+
+.resume-entry-desc {
+  color: #2a2a2a;
+  line-height: 1.6;
+}
+
+.resume-skills {
+  color: #2a2a2a;
+  line-height: 1.8;
+}
+
+.resume-links {
+  color: #6a6a6a;
+  font-size: 0.9rem;
+}
+
+.resume-links a {
+  color: #2a2a2a;
+  text-decoration: none;
+  margin-right: 16px;
+}

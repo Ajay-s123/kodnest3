@@ -1,0 +1,22 @@
+.top-nav {
+  display: flex;
+  gap: 40px;
+  padding: 24px 40px;
+  background: #fff;
+  border-bottom: 1px solid #d4d2cc;
+}
+
+.top-nav a {
+  color: #6a6a6a;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.top-nav a:hover {
+  color: #2a2a2a;
+}
+
+.top-nav a.active {
+  color: #8B0000;
+}
